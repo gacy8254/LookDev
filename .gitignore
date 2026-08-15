@@ -1,0 +1,45 @@
+# ===== Unreal Engine 5 自动生成目录 =====
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+Build/
+Crashes/
+Autosaves/
+Thumbnails/
+# 地图烘焙数据（可重建）
+*_BuiltData.uasset
+
+# ===== 插件里的生成物 =====
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+# 如果你把插件源码也提交，注意别误伤；只忽略生成物就行
+
+# ===== Visual Studio / Rider / Xcode =====
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.vcxproj
+*.vcxproj.filters
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcodeproj
+*.xcworkspace
+
+# ===== 操作系统垃圾 =====
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+*~
+
+# ===== 本地配置/个人数据 =====
+/Config/Local/
+/Content/Developers/
+*.user
+*.DotSettings.user
